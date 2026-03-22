@@ -18,7 +18,7 @@ def record_audio(duration=5, fs=16000):
     recording = np.squeeze(recording)
 
     # Define permanent file path
-    folder_path = r"D:\A_MY_FOLDER\Real_Time_Audio_Recognition\src\realtime"
+    folder_path = r"D:\A_MY_FOLDER\Real_Time_Audio_Recognition_Frontend\src\realtime"
     os.makedirs(folder_path, exist_ok=True)  # make sure folder exists
     filename = os.path.join(folder_path, "recorded_audio.wav")
 

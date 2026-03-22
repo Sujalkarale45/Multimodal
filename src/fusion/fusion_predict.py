@@ -13,7 +13,7 @@ from src.realtime.speech_to_text import record_audio
 from src.audio.preprocess import extract_features
 
 # -------------------------------
-# CONFIG
+# CONFIG 
 # -------------------------------
 
 SAMPLE_RATE = 22050
@@ -23,6 +23,8 @@ AUDIO_MODEL_PATH = "models/audio_cnn_model.h5"
 LABEL_ENCODER_PATH = "models/label_encoder.pkl"
 
 TEXT_MODEL_DIR = "D:/A_MY_FOLDER/Real_Time_Audio_Recognition_Frontend/models/text_emotion"
+
+          # TEXT_MODEL_DIR = "models/text_emotion" { IT WILL WORK IN OTHERS LAPTOPS AS WELL }
 
 EMOTIONS = ["happy", "sad", "angry", "fear"]
 
@@ -137,8 +139,8 @@ def fuse_predictions(audio_probs, text_probs, audio_weight=AUDIO_WEIGHT):
 
 if __name__ == "__main__":
 
-    print("\n🎤 Recording audio (7 seconds)...")
-    audio_file = record_audio(duration=7)
+    print("\n🎤 Recording audio (5 seconds)...")
+    audio_file = record_audio(duration=5)
 
     print("\n📝 Transcribing audio to text...")
     text = transcribe_text(audio_file)
